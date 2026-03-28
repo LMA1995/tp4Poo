@@ -23,8 +23,33 @@ const rectangulo=
             alert(`El perimetro es ${perimetro}`)
         }
         
+    },
+    modificarValor()
+    {
+        const opcion=prompt('¿Desea actualizar los valores del rectangulo');
+    switch (opcion) {
+    case 'si':
+    case 'Si':
+    case 'SI':
+        this.base=parseFloat(prompt('Ingrese el nuuevo valor de la base'));
+        alert(`El nuevo valor de la base es ${this.base}`)
+        this.altura=parseFloat(prompt('Ingrese el nuuevo valor de la altura'));
+              alert(`El nuevo valor de la altura es ${this.altura}`)
+        
+        break;
+    case 'no':
+    case 'No':
+    case 'NO':
+        alert('Adios')
+              
+    default:
+        break;
+}
     }
   
 }
+rectangulo.calcularArea();
+rectangulo.calcularPerimetro();
+rectangulo.modificarValor();
 rectangulo.calcularArea();
 rectangulo.calcularPerimetro();
