@@ -15,9 +15,9 @@ function aniadirContacto()
         
     }
     
-        const contactoNuevo =crearContacto();
+    const contactoNuevo =crearContacto();
     
-    const existe = contactos.some(contacto => contacto.nombre === contactoNuevo.nombre);
+    const existe = contactos.some(contacto => contacto.nombre === contactoNuevo.nombre && contacto.numero===contactoNuevo.numero);
     if(existe)
     {
         alert('El contacto ya existe');
@@ -45,6 +45,4 @@ opcion= prompt(`1-Añadir contacto
 }while(opcion !== '0');
 
 
-
-//funcion para validar si el contacto existe
  
